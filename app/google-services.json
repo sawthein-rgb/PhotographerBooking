@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "691647396043",
+    "project_id": "photographerbooking",
+    "storage_bucket": "photographerbooking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:691647396043:android:cfbcafe24f9235aade434e",
+        "android_client_info": {
+          "package_name": "com.example.photographerbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABTiu5vNwyWqA2tJ-K5q-pIYPNKxPAj04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

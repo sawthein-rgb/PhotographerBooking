@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Book a Photographer"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/gold"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etClientName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your name"
+            android:inputType="textPersonName"
+            android:background="@drawable/bg_input"
+            android:padding="14dp"
+            android:textColor="@color/text_white"
+            android:textColorHint="@color/text_gray" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Type of shoot"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input"
+            android:padding="4dp">
+
+            <Spinner
+                android:id="@+id/spShootType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/gold" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add-ons"
+            android:textColor="@color/text_gray"
+            android:layout_marginTop="20dp" />
+
+        <CheckBox
+            android:id="@+id/cbEditing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Photo editing"
+            android:textColor="@color/text_white"
+            android:buttonTint="@color/gold" />
+
+        <CheckBox
+            android:id="@+id/cbAlbum"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Printed album"
+            android:textColor="@color/text_white"
+            android:buttonTint="@color/gold" />
+
+        <TextView
+            android:id="@+id/tvHours"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Duration: 1 hour"
+            android:textColor="@color/text_white"
+            android:layout_marginTop="20dp" />
+
+        <SeekBar
+            android:id="@+id/sbHours"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="7"
+            android:progress="0"
+            android:progressTint="@color/gold"
+            android:thumbTint="@color/gold" />
+
+        <Button
+            android:id="@+id/btnDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Select date"
+            android:textColor="@color/gold"
+            android:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/gold"
+            app:strokeWidth="1dp"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnTime"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Select time"
+            android:textColor="@color/gold"
+            android:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/gold"
+            app:strokeWidth="1dp"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total: $0"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/gold"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnBook"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Book Now"
+            android:textColor="@color/dark_bg"
+            android:backgroundTint="@color/gold"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="28dp" />
+
+        <Button
+            android:id="@+id/btnMyBookings"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="My Bookings"
+            android:textColor="@color/gold"
+            android:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/gold"
+            app:strokeWidth="2dp"
+            app:cornerRadius="12dp"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>
